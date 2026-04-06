@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Contact Big Ed Realty — Reach out to Ed directly for buying, selling, investing, or education inquiries. Request a personal priority call today." />
+    <title>Contact | Big Ed Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="site.css" />
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ══ TOP BAR ══ -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-contact">
+                <a href="tel:+10000000000"><i class="fa-solid fa-phone"></i>&nbsp; (xxx) xxx-xxxx</a>
+                <a href="mailto:ed@bigedrealty.com"><i class="fa-solid fa-envelope"></i>&nbsp; ed@bigedrealty.com</a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ HEADER / NAV ══ -->
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Big Ed Realty – Home">
+                <div class="logo-img-placeholder" aria-hidden="true">LOGO<br />HERE</div>
+                <div class="logo-text">
+                    <span class="brand-name">Big Ed Realty</span>
+                    <span class="brand-tagline">Satisfaction Guaranteed</span>
+                </div>
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="classes.html">Classes</a></li>
+                    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ── Page Hero ── -->
+        <section class="page-hero">
+            <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Contact</p>
+            <h1>Get in Touch</h1>
+            <p>Whether you're ready to move or just exploring your options — Ed is here and happy to have a real
+                conversation about your situation.</p>
+        </section>
+
+        <!-- ── Contact Grid ── -->
+        <section class="section" id="contact-form">
+            <div class="container">
+                <div class="contact-grid">
+
+                    <!-- ── Contact Form ── -->
+                    <div class="reveal">
+                        <span class="pink-label">Send a Message</span>
+                        <h2>Let's Start a Conversation</h2>
+                        <div class="divider"></div>
+                        <p style="margin-bottom:28px;">Fill out the form below and Ed will get back to you personally.
+                            No automated responses, no runaround — just a direct follow-up from the man himself.</p>
+
+                        <form data-form="contact" novalidate>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-first">First Name <span
+                                            style="color:var(--pink)">*</span></label>
+                                    <input type="text" id="contact-first" name="first_name"
+                                        placeholder="Your first name" required autocomplete="given-name" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-last">Last Name <span style="color:var(--pink)">*</span></label>
+                                    <input type="text" id="contact-last" name="last_name" placeholder="Your last name"
+                                        required autocomplete="family-name" />
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address <span
+                                            style="color:var(--pink)">*</span></label>
+                                    <input type="email" id="contact-email" name="email" placeholder="you@example.com"
+                                        required autocomplete="email" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-phone">Phone Number <span
+                                            style="color:var(--pink)">*</span></label>
+                                    <input type="tel" id="contact-phone" name="phone" placeholder="(xxx) xxx-xxxx"
+                                        required autocomplete="tel" />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-interest">I'm Interested In <span
+                                        style="color:var(--pink)">*</span></label>
+                                <select id="contact-interest" name="interest" required>
+                                    <option value="" disabled selected>Select your area of interest</option>
+                                    <option value="buying">Buying a home</option>
+                                    <option value="selling">Selling a property</option>
+                                    <option value="investing">Real estate investing</option>
+                                    <option value="classes">Real estate classes / education</option>
+                                    <option value="consulting">Consulting or coaching</option>
+                                    <option value="general">General inquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-timeline">How Soon Are You Looking to Act? <span
+                                        style="color:var(--pink)">*</span></label>
+                                <select id="contact-timeline" name="timeline" required>
+                                    <option value="" disabled selected>Select a timeframe</option>
+                                    <option value="now">Right away — I'm ready now</option>
+                                    <option value="1-3months">Within 1–3 months</option>
+                                    <option value="3-6months">Within 3–6 months</option>
+                                    <option value="6-12months">Within 6–12 months</option>
+                                    <option value="exploring">Just exploring for now</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-contact-method">Best Way to Reach You</label>
+                                <select id="contact-contact-method" name="contact_method">
+                                    <option value="" disabled selected>Select preferred contact method</option>
+                                    <option value="phone">Phone call</option>
+                                    <option value="email">Email</option>
+                                    <option value="either">Either is fine</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Message <span style="color:var(--pink)">*</span></label>
+                                <textarea id="contact-message" name="message"
+                                    placeholder="Tell us a bit about your situation — the more context you share, the better Ed can help."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary"
+                                style="width:100%; font-size:1.05rem; padding:16px;">
+                                <i class="fa-solid fa-paper-plane"></i>&nbsp; Send My Message
+                            </button>
+                            <p class="form-note text-center mt-8">Your information is kept private and will never be
+                                shared or sold.</p>
+                            <div class="form-message" role="alert"></div>
+                        </form>
+                    </div>
+
+                    <!-- ── Contact Info Sidebar ── -->
+                    <div class="reveal" style="--delay:0.15s">
+
+                        <!-- Priority Call Box -->
+                        <div class="priority-box" id="priority">
+                            <span
+                                style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--pink-light); display:block; margin-bottom:8px;">&#9733;
+                                Priority Service</span>
+                            <h3>Request a Personal Priority Call</h3>
+                            <p>Skip the form — request a direct call from Ed. He'll personally walk you through your
+                                situation and your next best move, no strings attached.</p>
+                            <span class="phone-cta"><a href="tel:+10000000000" style="color:inherit;">(xxx)
+                                    xxx-xxxx</a></span>
+
+                            <form data-form="priority" novalidate style="margin-top:16px;">
+                                <div class="form-group">
+                                    <label for="priority-name" style="color:rgba(255,255,255,0.85);">Your Name <span
+                                            style="color:var(--pink-light)">*</span></label>
+                                    <input type="text" id="priority-name" name="name" placeholder="Your full name"
+                                        required autocomplete="name" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="priority-phone" style="color:rgba(255,255,255,0.85);">Your Phone Number
+                                        <span style="color:var(--pink-light)">*</span></label>
+                                    <input type="tel" id="priority-phone" name="phone"
+                                        placeholder="Best number to reach you" required autocomplete="tel" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="priority-best-time" style="color:rgba(255,255,255,0.85);">Best Time to
+                                        Call</label>
+                                    <select id="priority-best-time" name="best_time">
+                                        <option value="" disabled selected>Preferred time of day</option>
+                                        <option value="morning">Morning (8am – 12pm)</option>
+                                        <option value="afternoon">Afternoon (12pm – 5pm)</option>
+                                        <option value="evening">Evening (5pm – 8pm)</option>
+                                        <option value="anytime">Anytime</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-primary" style="width:100%;">
+                                    <i class="fa-solid fa-phone-volume"></i>&nbsp; Request My Call
+                                </button>
+                                <div class="form-message" role="alert"></div>
+                            </form>
+                        </div>
+
+                        <!-- Direct Contact Info -->
+                        <div style="margin-top:36px;">
+                            <span class="pink-label">Direct Contact</span>
+                            <h3 style="margin-bottom:20px;">Reach Ed Directly</h3>
+
+                            <div class="contact-info-item">
+                                <span class="ci-icon"><i class="fa-solid fa-phone"></i></span>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <p><a href="tel:+10000000000">(xxx) xxx-xxxx</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <span class="ci-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <div>
+                                    <strong>Email</strong>
+                                    <p><a href="mailto:ed@bigedrealty.com">ed@bigedrealty.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <span class="ci-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <div>
+                                    <strong>Office Location</strong>
+                                    <p>[Street Address]<br />[City, State ZIP]</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <span class="ci-icon"><i class="fa-solid fa-clock"></i></span>
+                                <div>
+                                    <strong>Hours of Availability</strong>
+                                    <p>Mon – Fri: 8:00 AM – 7:00 PM<br />Sat: 9:00 AM – 5:00 PM<br />Sun: By appointment
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <span class="ci-icon"><i class="fa-solid fa-id-badge"></i></span>
+                                <div>
+                                    <strong>License</strong>
+                                    <p>Licensed Real Estate Professional<br />Lic. No. [000000] — [State]</p>
+                                </div>
+                            </div>
+
+                            <!-- Social links -->
+                            <div style="margin-top:20px;">
+                                <p
+                                    style="font-weight:600; font-size:0.9rem; margin-bottom:10px; color:var(--dark-gray); text-transform:uppercase; letter-spacing:0.07em;">
+                                    Follow Ed</p>
+                                <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                                    <a href="#" class="btn btn-outline-pink"
+                                        style="padding:10px 16px; font-size:0.85rem;" aria-label="Facebook"><i
+                                            class="fa-brands fa-facebook-f"></i></a>
+                                    <a href="#" class="btn btn-outline-pink"
+                                        style="padding:10px 16px; font-size:0.85rem;" aria-label="Instagram"><i
+                                            class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" class="btn btn-outline-pink"
+                                        style="padding:10px 16px; font-size:0.85rem;" aria-label="LinkedIn"><i
+                                            class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="btn btn-outline-pink"
+                                        style="padding:10px 16px; font-size:0.85rem;" aria-label="YouTube"><i
+                                            class="fa-brands fa-youtube"></i></a>
+                                    <a href="#" class="btn btn-outline-pink"
+                                        style="padding:10px 16px; font-size:0.85rem;" aria-label="TikTok"><i
+                                            class="fa-brands fa-tiktok"></i></a>
+                                    <a href="#" class="btn btn-outline-pink"
+                                        style="padding:10px 16px; font-size:0.85rem;" aria-label="X / Twitter"><i
+                                            class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Map Placeholder -->
+                            <div class="contact-map-placeholder">
+                                <div class="ph-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <span><strong>Office Location Map</strong><br />Google Maps embed goes here</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── What Happens Next ── -->
+        <section class="section section--gray">
+            <div class="container">
+                <h2 class="section-title reveal">What Happens After You Reach Out?</h2>
+                <p class="section-subtitle reveal">No surprises. No automated runaround. Here's exactly what to expect.
+                </p>
+
+                <div class="process-steps">
+                    <div class="process-step reveal">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h3>Ed Reviews Your Message</h3>
+                            <p>Every inquiry is personally reviewed by Ed — not a team member, not an automated system.
+                                He reads what you write and responds accordingly.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal" style="--delay:0.08s">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h3>You Hear Back Directly</h3>
+                            <p>Expect a personal response by phone or email — whichever you prefer. Ed believes in real
+                                conversations, not copy-paste replies.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal" style="--delay:0.16s">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h3>We Define Your Next Step Together</h3>
+                            <p>No commitment required up front. The goal of the first conversation is simply to
+                                understand your situation and figure out what makes the most sense for you.</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal" style="--delay:0.24s">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h3>You Move with Confidence</h3>
+                            <p>Whether that means moving forward right away or coming back when the time is right, you
+                                leave the conversation informed, clear, and supported.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CTA Banner ── -->
+        <section class="cta-banner">
+            <span class="clock-icon" aria-hidden="true">&#128336;</span>
+            <h2>Don't Wait to Start the Conversation.</h2>
+            <p>Whether you're ready to act now or just want to understand your options — reaching out costs nothing and
+                could change everything. Ed is ready to talk.</p>
+            <div class="hero-actions flex-center flex-wrap gap-16">
+                <a href="#priority" class="btn btn-primary"><i class="fa-solid fa-phone"></i>&nbsp; Request a Priority
+                    Call</a>
+                <a href="#contact-form" class="btn btn-outline">Send a Message</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ══ FOOTER ══ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="brand-name">Big Ed Realty</span>
+                    <span class="tagline">&ldquo;Satisfaction Guaranteed.&rdquo;</span>
+                    <p>Real estate solutions built on loyalty and integrity. Serving buyers, sellers, and investors with
+                        a first-class experience — every time.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Ed</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Buying a Home</a></li>
+                        <li><a href="services.html">Selling a Property</a></li>
+                        <li><a href="services.html">Real Estate Investing</a></li>
+                        <li><a href="services.html">Consulting &amp; Coaching</a></li>
+                        <li><a href="classes.html">Education Classes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+10000000000"><i class="fa-solid fa-phone"></i>&nbsp; (xxx) xxx-xxxx</a></li>
+                        <li><a href="mailto:ed@bigedrealty.com"><i class="fa-solid fa-envelope"></i>&nbsp;
+                                ed@bigedrealty.com</a></li>
+                        <li style="color:rgba(255,255,255,0.65); font-size:0.9rem;"><i
+                                class="fa-solid fa-location-dot"></i>&nbsp; [City, State]</li>
+                        <li style="color:rgba(255,255,255,0.65); font-size:0.9rem;"><i
+                                class="fa-solid fa-id-badge"></i>&nbsp; Lic. No. [000000]</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2025 Big Ed Realty. All rights reserved.</span>
+                <span>Licensed Real Estate Professional &nbsp;|&nbsp; <a href="#">Privacy Policy</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="site.js"></script>
+</body>
+
+</html>
