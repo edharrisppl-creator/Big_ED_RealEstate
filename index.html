@@ -71,7 +71,8 @@
     <main id="main-content">
 
         <!-- ── Hero ── -->
-        <section class="hero" aria-label="Welcome to Big Ed Realty">
+        <section class="hero" aria-label="Welcome to Big Ed Realty"
+            style="--hero-bg-image: url('assets/images/ed-single-family-modern.jpg');">
             <div class="container">
 
                 <div class="hero-content reveal">
@@ -80,6 +81,14 @@
                     <span class="tagline">&ldquo;Satisfaction Guaranteed.&rdquo;</span>
                     <p>I turn large or small complex situations into clear, attainable solutions — using proven
                         techniques that create stress-free, timely results for every client I serve.</p>
+                    <div class="property-type-strip property-type-strip--left" aria-label="Property types handled">
+                        <span class="property-type-chip">SF Homes</span>
+                        <span class="property-type-chip">Multi-Family</span>
+                        <span class="property-type-chip">Commercial</span>
+                        <span class="property-type-chip">Land</span>
+                        <span class="property-type-chip">Condos</span>
+                        <span class="property-type-chip">Leases &amp; Rentals</span>
+                    </div>
                     <div class="hero-actions">
                         <a href="contact.html#priority" class="btn btn-primary">
                             <i class="fa-solid fa-phone-volume"></i>&nbsp; Request a Priority Call
@@ -89,9 +98,23 @@
                 </div>
 
                 <div class="reveal" style="--delay: 0.2s">
-                    <div class="hero-image-placeholder">
-                        <div class="ph-icon" aria-hidden="true"><i class="fa-regular fa-image"></i></div>
-                        <span><strong>Agent Photo</strong><br />Professional headshot<br />recommended here</span>
+                    <div class="hero-photo-stack" aria-label="Ed Harris and featured property experience">
+                        <figure class="hero-portrait">
+                            <img src="assets/images/ed-portrait-hero.jpg"
+                                alt="Ed Harris, licensed real estate professional" />
+                        </figure>
+                        <div class="hero-proof-grid">
+                            <figure class="hero-proof-card">
+                                <img src="assets/images/ed-apartment-building.jpg"
+                                    alt="Apartment building represented in Ed Harris real estate work" />
+                                <span>Multi-Family</span>
+                            </figure>
+                            <figure class="hero-proof-card">
+                                <img src="assets/images/ed-commercial-rehab.jpg"
+                                    alt="Commercial rehab property represented in Ed Harris real estate work" />
+                                <span>Commercial</span>
+                            </figure>
+                        </div>
                     </div>
                 </div>
 
@@ -125,9 +148,9 @@
             <div class="container">
 
                 <div class="reveal">
-                    <div class="img-placeholder" style="aspect-ratio:3/4;">
-                        <div class="ph-icon" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></div>
-                        <span><strong>Agent Headshot</strong><br />Portrait photo placeholder</span>
+                    <div class="img-placeholder generated-image-frame" style="aspect-ratio:3/4;">
+                        <img src="assets/images/ed-portrait-about.jpg"
+                            alt="Ed Harris ready to guide clients through their real estate decisions" loading="lazy" />
                     </div>
                 </div>
 
@@ -156,36 +179,70 @@
                 <h2 class="section-title reveal">What I Can Do For You</h2>
                 <p class="section-subtitle reveal">First-class service designed to solve real problems with real
                     solutions — no matter where you are in your real estate journey.</p>
+                <div class="property-type-strip reveal" aria-label="Real estate property types Ed handles">
+                    <span class="property-type-chip">SF Homes</span>
+                    <span class="property-type-chip">Multi-Family Homes</span>
+                    <span class="property-type-chip">Commercial</span>
+                    <span class="property-type-chip">Land</span>
+                    <span class="property-type-chip">Wholesale</span>
+                    <span class="property-type-chip">Rehabs</span>
+                    <span class="property-type-chip">Foreclosures</span>
+                    <span class="property-type-chip">Short Sales</span>
+                    <span class="property-type-chip">Condos</span>
+                    <span class="property-type-chip">Townhomes</span>
+                    <span class="property-type-chip">Lakefront</span>
+                    <span class="property-type-chip">Community</span>
+                    <span class="property-type-chip">Leases &amp; Rentals</span>
+                </div>
 
                 <div class="services-grid">
 
                     <div class="service-card reveal">
+                        <div class="service-card-image">
+                            <img src="assets/images/ed-single-family-modern.jpg"
+                                alt="Modern single-family home from Ed Harris property photos" loading="lazy" />
+                        </div>
                         <span class="card-icon"><i class="fa-solid fa-house" style="color:var(--pink)"></i></span>
                         <h3>Buying a Home</h3>
                         <p>Navigate the market with clarity and confidence. From first-time buyers to seasoned
-                            investors, I help you find the right property at the right price.</p>
+                            investors, I help you find the right SF home, condo, townhome, lakefront property, or
+                            community fit at the right price.</p>
                     </div>
 
                     <div class="service-card reveal" style="--delay:0.1s">
+                        <div class="service-card-image">
+                            <img src="assets/images/ed-single-family-classic.jpg"
+                                alt="Single-family property from Ed Harris property photos" loading="lazy" />
+                        </div>
                         <span class="card-icon"><i class="fa-solid fa-sign-hanging"
                                 style="color:var(--pink)"></i></span>
                         <h3>Selling Your Property</h3>
                         <p>Strategic pricing, expert marketing, and skilled negotiation to get you top dollar — on your
-                            timeline, your terms.</p>
+                            timeline, your terms, whether it is residential, commercial, land, or a rental asset.</p>
                     </div>
 
                     <div class="service-card reveal" style="--delay:0.2s">
+                        <div class="service-card-image">
+                            <img src="assets/images/ed-apartment-building.jpg"
+                                alt="Apartment building from Ed Harris property photos" loading="lazy" />
+                        </div>
                         <span class="card-icon"><i class="fa-solid fa-chart-line" style="color:var(--pink)"></i></span>
                         <h3>Real Estate Investing</h3>
                         <p>Build long-term wealth through smart, informed property investments. I help identify
-                            opportunities that others overlook.</p>
+                            multi-family homes, wholesale deals, rehabs, foreclosures, short sales, and leases or
+                            rentals that others overlook.</p>
                     </div>
 
                     <div class="service-card reveal" style="--delay:0.3s">
+                        <div class="service-card-image">
+                            <img src="assets/images/consulting-table.jpg"
+                                alt="Real estate consulting and planning table" loading="lazy" />
+                        </div>
                         <span class="card-icon"><i class="fa-solid fa-handshake" style="color:var(--pink)"></i></span>
                         <h3>Consulting &amp; Coaching</h3>
                         <p>One-on-one guidance to help you understand your options, make informed decisions, and move
-                            forward with total confidence.</p>
+                            forward with total confidence across residential, commercial, land, and investment
+                            situations.</p>
                     </div>
 
                 </div>
@@ -213,10 +270,11 @@
                     <div class="divider"></div>
                     <p>My real estate classes are built for every level — from curious newcomers to experienced
                         investors sharpening their edge. No fluff. Just proven knowledge, real-world strategies, and
-                        personal guidance you won't find in a textbook.</p>
+                        personal guidance you won't find in a textbook, including buyer lists, public-record leads,
+                        rehab analysis, reverse wholesaling, and investor paperwork basics.</p>
                     <ul style="list-style:disc; padding-left:22px; color:var(--dark-gray); margin-bottom:26px;">
                         <li style="margin-bottom:8px;">Beginner through advanced learning tracks</li>
-                        <li style="margin-bottom:8px;">Buying, selling, and investing fundamentals</li>
+                        <li style="margin-bottom:8px;">Buying, selling, wholesaling, rehabs, and investing fundamentals</li>
                         <li style="margin-bottom:8px;">Personalized coaching available</li>
                         <li style="margin-bottom:8px;">Complete a short application to find your level</li>
                     </ul>
@@ -333,8 +391,8 @@
                 <div class="footer-brand">
                     <span class="brand-name">Big Ed Realty</span>
                     <span class="tagline">&ldquo;Satisfaction Guaranteed.&rdquo;</span>
-                    <p>I build real estate solutions on loyalty and integrity, serving buyers, sellers, and investors with
-                        a first-class experience — every single time.</p>
+                    <p>I build real estate solutions on loyalty and integrity, serving buyers, sellers, and investors
+                        across SF homes, multi-family, commercial, land, rehabs, condos, townhomes, and rentals.</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/edharrissells" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
                         <a href="https://www.instagram.com/edharrissells" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
@@ -363,7 +421,8 @@
                         <li><a href="services.html">Buying a Home</a></li>
                         <li><a href="services.html">Selling a Property</a></li>
                         <li><a href="services.html">Real Estate Investing</a></li>
-                        <li><a href="services.html">Consulting &amp; Coaching</a></li>
+                        <li><a href="services.html">Commercial, Land &amp; Rentals</a></li>
+                        <li><a href="services.html">Wholesale, Rehabs &amp; Foreclosures</a></li>
                         <li><a href="classes.html">Education Classes</a></li>
                     </ul>
                 </div>
