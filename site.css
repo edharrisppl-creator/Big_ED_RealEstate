@@ -533,6 +533,68 @@ body.nav-open { overflow: hidden; }
 }
 .about-teaser .img-placeholder { aspect-ratio: 3 / 4; }
 
+/* === Homepage Pathways === */
+.home-pathways {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.90) 52%, rgba(244,244,244,0.96) 100%),
+    url('assets/images/ed-single-family-modern.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.home-pathways .container {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.92fr) 1.35fr;
+  gap: 54px;
+  align-items: center;
+}
+.home-pathways-intro p {
+  color: var(--dark-gray);
+}
+.home-pathway-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 18px;
+}
+.home-pathway-card {
+  display: block;
+  min-height: 100%;
+  padding: 28px 24px;
+  background: var(--white);
+  border: 1px solid var(--border-gray);
+  border-top: 4px solid var(--pink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--dark-gray);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+.home-pathway-card:hover {
+  color: var(--dark-gray);
+  border-color: rgba(194,24,91,0.42);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-4px);
+}
+.home-pathway-card .pathway-icon {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(194,24,91,0.10);
+  color: var(--pink);
+  border-radius: 50%;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+}
+.home-pathway-card h3 {
+  font-size: 1.18rem;
+  margin-bottom: 8px;
+}
+.home-pathway-card p {
+  margin-bottom: 0;
+  color: var(--mid-gray);
+  font-size: 0.92rem;
+}
+
 /* === Services Grid === */
 .services-grid {
   display: grid;
@@ -1105,6 +1167,7 @@ body.nav-open { overflow: hidden; }
   .hero-photo-stack                { max-width: 360px; }
   .hero-proof-grid                 { margin-left: 0; }
   .about-teaser .container,
+  .home-pathways .container,
   .classes-section .container,
   .about-intro .container,
   .contact-grid                    { grid-template-columns: 1fr; gap: 40px; }
@@ -1152,6 +1215,7 @@ body.nav-open { overflow: hidden; }
   .hero-proof-grid       { grid-template-columns: 1fr; margin-top: 14px; }
   .page-hero             { padding: 64px 18px; }
   .property-type-strip   { justify-content: flex-start; margin-top: 0; }
+  .home-pathway-grid     { grid-template-columns: 1fr; }
   .direct-contact-panel  { grid-template-columns: 1fr; padding-top: 34px; }
   .direct-contact-panel > .pink-label { margin-bottom: -18px; }
   .direct-social-block   { padding: 24px 18px; }
