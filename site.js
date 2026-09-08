@@ -125,23 +125,59 @@ document.addEventListener('DOMContentLoaded', function () {
         return;
       }
 
-      // Success
+      openEmailDraft(form, formType);
       showMessage(form, getSuccessMessage(formType), 'success');
-      form.reset();
     });
   });
 
   function getSuccessMessage(type) {
     switch (type) {
       case 'contact':
-        return 'Thank you for reaching out! Ed will personally follow up with you very soon.';
+        return 'Your email program should open with your message. Review it, then select Send to contact Ed.';
       case 'application':
-        return 'Application received! We\'ll review your experience level and connect you with the right class track. Talk soon.';
+        return 'Your email program should open with your registration request. Review it, then select Send to contact Ed.';
       case 'priority':
-        return 'Priority call request received. Expect a personal call from Ed shortly — thank you!';
+        return 'Your email program should open with your call request. Review it, then select Send to contact Ed.';
       default:
-        return 'Submitted successfully. Thank you!';
+        return 'Your email program should open. Review the message, then select Send.';
     }
+  }
+
+  function openEmailDraft(form, type) {
+    var subjects = {
+      contact: "QRT's Investment website inquiry for Ed Harris",
+      application: "QRT's Investment class registration request",
+      priority: "QRT's Investment personal call request for Ed Harris"
+    };
+    var labels = {
+      first_name: 'First name',
+      last_name: 'Last name',
+      name: 'Name',
+      email: 'Email',
+      phone: 'Phone',
+      interest: 'Area of interest',
+      timeline: 'Timeline',
+      contact_method: 'Preferred contact method',
+      message: 'Message',
+      experience_level: 'Experience level',
+      interest_area: 'Class interest',
+      goal: 'Main goal',
+      referral: 'Referral source',
+      notes: 'Additional notes',
+      best_time: 'Best time to call'
+    };
+    var lines = [];
+
+    new FormData(form).forEach(function (value, key) {
+      if (String(value).trim()) {
+        lines.push((labels[key] || key) + ': ' + String(value).trim());
+      }
+    });
+
+    var subject = subjects[type] || "QRT's Investment website inquiry";
+    var href = 'mailto:edharrissells@yahoo.com?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(lines.join('\n\n'));
+    window.location.href = href;
   }
 
   function showMessage(form, msg, type) {

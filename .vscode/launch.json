@@ -1,15 +1,17 @@
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "msedge",
+            "type": "pwa-msedge",
             "request": "launch",
-            "name": "Debug website in Edge",
+            "name": "Debug QRT's Investment in Edge",
             "file": "${workspaceFolder}/index.html",
-            "webRoot": "${workspaceFolder}"
+            "webRoot": "${workspaceFolder}",
+            "userDataDir": "${env:TEMP}\\qrt-investment-edge-debug",
+            "runtimeArgs": [
+                "--new-window"
+            ],
+            "timeout": 30000
         }
     ]
 }
