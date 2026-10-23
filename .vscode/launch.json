@@ -2,12 +2,12 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "type": "pwa-msedge",
+            "type": "msedge",
             "request": "launch",
-            "name": "Debug QRT's Investment in Edge",
+            "name": "Debug QRTS Investments in Edge",
             "file": "${workspaceFolder}/index.html",
             "webRoot": "${workspaceFolder}",
-            "userDataDir": "${env:TEMP}\\qrt-investment-edge-debug",
+            "userDataDir": "${env:TEMP}\\qrts-investments-edge-debug",
             "runtimeArgs": [
                 "--new-window"
             ],

@@ -5,8 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Learn with Ed Harris through QRT's Investment in a live virtual real estate investor foundation class covering business models, scripts, forms, systems, KPIs, and property search filters." />
-    <title>Classes | QRT's Investment</title>
+        content="Learn with Ed Harris through QRTS Investments in a live virtual real estate investor foundation class covering business models, scripts, forms, systems, KPIs, and property search filters." />
+    <title>Classes | QRTS Investments</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -43,10 +43,10 @@
     <!-- ══ HEADER / NAV ══ -->
     <header class="site-header">
         <div class="container">
-            <a href="index.html" class="logo" aria-label="QRT's Investment Home">
+            <a href="index.html" class="logo" aria-label="QRTS Investments Home">
                 <span class="brand-mark" aria-hidden="true"><img src="assets/logos/concepts/QTRS_Imvestments_logo.png" alt="" /></span>
                 <div class="logo-text">
-                    <span class="brand-name">QRT's Investment</span>
+                    <span class="brand-name">QRTS Investments</span>
                     <span class="brand-tagline">Satisfaction Guaranteed</span>
                 </div>
             </a>
@@ -70,7 +70,7 @@
         <!-- ── Page Hero ── -->
         <section class="page-hero"
             style="--page-hero-image: url('assets/images/classes-workshop.jpg');">
-            <div class="hero-brand-crest" aria-label="QRT's Investment family legacy emblem">
+            <div class="hero-brand-crest" aria-label="QRTS Investments family legacy emblem">
                 <img src="assets/logos/concepts/QTRS_Imvestments_logo.png" alt="" />
                 <span>Family &bull; Legacy &bull; Service</span>
             </div>
@@ -255,109 +255,64 @@
                     will follow up with information about the next available Foundation class.</p>
 
                 <div class="application-wrapper reveal">
-                    <form data-form="application" novalidate>
+                    <div id="webformafy-embed-9rxh45is"
+                        style="width:100%;max-width:100%;overflow:hidden;line-height:0;"></div>
+                    <script>
+                        (function () {
+                            var root = document.getElementById("webformafy-embed-9rxh45is");
+                            if (!root) return;
 
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="app-first">First Name <span style="color:var(--pink)">*</span></label>
-                                <input type="text" id="app-first" name="first_name" placeholder="Your first name"
-                                    required autocomplete="given-name" />
-                            </div>
-                            <div class="form-group">
-                                <label for="app-last">Last Name <span style="color:var(--pink)">*</span></label>
-                                <input type="text" id="app-last" name="last_name" placeholder="Your last name" required
-                                    autocomplete="family-name" />
-                            </div>
-                        </div>
+                            var src = "https://webformafy.com/Public/Form/45?embed=1&autoResize=1";
+                            var frame = document.createElement("iframe");
 
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="app-email">Email Address <span style="color:var(--pink)">*</span></label>
-                                <input type="email" id="app-email" name="email" placeholder="you@example.com" required
-                                    autocomplete="email" />
-                            </div>
-                            <div class="form-group">
-                                <label for="app-phone">Phone Number <span style="color:var(--pink)">*</span></label>
-                                <input type="tel" id="app-phone" name="phone" placeholder="(xxx) xxx-xxxx" required
-                                    autocomplete="tel" />
-                            </div>
-                        </div>
+                            frame.src = src;
+                            frame.width = "100%";
+                            frame.height = "640";
+                            frame.title = "Request registration details";
+                            frame.frameBorder = "0";
+                            frame.style.cssText = "display:block;width:100%;max-width:100%;height:640px;min-height:0;border:0;border-radius:12px;box-shadow:0 2px 16px rgba(15,23,42,0.12);overflow:hidden;";
 
-                        <div class="form-group">
-                            <label for="app-experience">Current Experience Level <span
-                                    style="color:var(--pink)">*</span></label>
-                            <select id="app-experience" name="experience_level" required>
-                                <option value="" disabled selected>Select your experience level</option>
-                                <option value="none">No experience, I am brand new to real estate</option>
-                                <option value="beginner">Beginner, I have researched but have not completed a deal
-                                </option>
-                                <option value="some">Some experience, I have bought or sold a home</option>
-                                <option value="moderate">Moderate experience, I own properties or have investor
-                                    experience</option>
-                                <option value="advanced">Advanced experience, I actively invest and want to sharpen my strategy
-                                </option>
-                            </select>
-                            <p class="form-note">Choose the description that comes closest to your current experience.</p>
-                        </div>
+                            root.appendChild(frame);
 
-                        <div class="form-group">
-                            <label for="app-interest">Primary Area of Interest <span
-                                    style="color:var(--pink)">*</span></label>
-                            <select id="app-interest" name="interest_area" required>
-                                <option value="" disabled selected>What are you most interested in learning?</option>
-                                <option value="foundation">The complete Foundation class</option>
-                                <option value="wholesale">Wholesaling</option>
-                                <option value="improvement">Property improvement</option>
-                                <option value="hold">Long term property ownership</option>
-                                <option value="scripts">Buyer and seller conversations</option>
-                                <option value="systems">Daily systems and KPI tracking</option>
-                            </select>
-                        </div>
+                            var origin = new URL(src).origin;
+                            window.addEventListener("message", function (event) {
+                                if (event.origin !== origin || !event.data) return;
 
-                        <div class="form-group">
-                            <label for="app-goal">What's Your Main Goal? <span
-                                    style="color:var(--pink)">*</span></label>
-                            <textarea id="app-goal" name="goal"
-                                placeholder="Tell me what you want to understand or accomplish."
-                                required></textarea>
-                        </div>
+                                if (event.data.type === "webformafy:resize") {
+                                    var nextHeight = Math.max(320, parseInt(event.data.height, 10) || 0);
+                                    frame.height = String(nextHeight);
+                                    frame.style.height = nextHeight + "px";
+                                    root.style.height = nextHeight + "px";
+                                    return;
+                                }
 
-                        <div class="form-group">
-                            <label for="app-timeline">How Soon Are You Looking to Take Action?</label>
-                            <select id="app-timeline" name="timeline">
-                                <option value="" disabled selected>Select a timeframe</option>
-                                <option value="october">October 2026</option>
-                                <option value="later">A later class</option>
-                                <option value="exploring">I am gathering information</option>
-                            </select>
-                        </div>
+                                if (event.data.type === "webformafy:redirect" && event.data.url) {
+                                    try {
+                                        var target = new URL(event.data.url);
+                                        if (target.protocol === "https:" || target.protocol === "http:") {
+                                            window.location.href = target.toString();
+                                        }
+                                    } catch (e) { }
+                                    return;
+                                }
 
-                        <div class="form-group">
-                            <label for="app-referral">How Did You Hear About Us?</label>
-                            <select id="app-referral" name="referral">
-                                <option value="" disabled selected>Select one</option>
-                                <option value="referral">Referred by a friend or client</option>
-                                <option value="social">Social media</option>
-                                <option value="search">Online search</option>
-                                <option value="event">Event or community</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
+                                if (event.data.type === "webformafy:order-confirmed") {
+                                    try {
+                                        window.dispatchEvent(new CustomEvent("webformafy:order-confirmed", { detail: event.data }));
+                                    } catch (e) { }
+                                    return;
+                                }
 
-                        <div class="form-group">
-                            <label for="app-notes">Anything Else You'd Like Me to Know?</label>
-                            <textarea id="app-notes" name="notes"
-                                placeholder="Share any questions or useful context."
-                                style="min-height:90px;"></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary"
-                            style="width:100%; font-size:1.05rem; padding:16px;">
-                            <i class="fa-solid fa-paper-plane"></i>&nbsp; Request Registration Details
-                        </button>
-                        <p class="form-note text-center mt-8">I review each request and respond personally.</p>
-                        <div class="form-message" role="alert"></div>
-                    </form>
+                                if (event.data.type === "webformafy:focus") {
+                                    try {
+                                        frame.scrollIntoView({ behavior: "smooth", block: "start" });
+                                    } catch (e) {
+                                        frame.scrollIntoView();
+                                    }
+                                }
+                            });
+                        })();
+                    </script>
                 </div>
 
             </div>
@@ -382,10 +337,10 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img class="footer-brand-mark" src="assets/logos/concepts/QTRS_Imvestments_logo.png"
-                        alt="QRT's Investment family legacy emblem" loading="lazy" />
-                    <span class="brand-name">QRT's Investment</span>
+                        alt="QRTS Investments family legacy emblem" loading="lazy" />
+                    <span class="brand-name">QRTS Investments</span>
                     <span class="tagline">&ldquo;Satisfaction Guaranteed.&rdquo;</span>
-                    <p>QRT's Investment is led by Ed Harris, a Florida real estate agent, investor, and educator
+                    <p>QRTS Investments is led by Ed Harris, a Florida real estate agent, investor, and educator
                         affiliated with Your Home Sold Guaranteed.</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/edharrissells" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
@@ -431,7 +386,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>&copy; 2026 QRT's Investment. All rights reserved.</span>
+                <span>&copy; 2026 QRTS Investments. All rights reserved.</span>
                 <span>Florida Real Estate License SL3617077 &nbsp;|&nbsp; Privacy inquiries by email</span>
             </div>
         </div>

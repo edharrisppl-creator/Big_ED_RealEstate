@@ -145,9 +145,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function openEmailDraft(form, type) {
     var subjects = {
-      contact: "QRT's Investment website inquiry for Ed Harris",
-      application: "QRT's Investment class registration request",
-      priority: "QRT's Investment personal call request for Ed Harris"
+      contact: "QRTS Investments website inquiry for Ed Harris",
+      application: "QRTS Investments class registration request",
+      priority: "QRTS Investments personal call request for Ed Harris"
     };
     var labels = {
       first_name: 'First name',
@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
 
-    var subject = subjects[type] || "QRT's Investment website inquiry";
+    var subject = subjects[type] || "QRTS Investments website inquiry";
     var href = 'mailto:edharrissells@yahoo.com?subject=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(lines.join('\n\n'));
     window.location.href = href;

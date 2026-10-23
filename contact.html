@@ -5,8 +5,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Contact Ed Harris at QRT's Investment by phone, text, or email for Florida real estate, investing, and education inquiries." />
-    <title>Contact | QRT's Investment</title>
+        content="Contact Ed Harris at QRTS Investments by phone, text, or email for Florida real estate, investing, and education inquiries." />
+    <title>Contact | QRTS Investments</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -43,10 +43,10 @@
     <!-- ══ HEADER / NAV ══ -->
     <header class="site-header">
         <div class="container">
-            <a href="index.html" class="logo" aria-label="QRT's Investment Home">
+            <a href="index.html" class="logo" aria-label="QRTS Investments Home">
                 <span class="brand-mark" aria-hidden="true"><img src="assets/logos/concepts/QTRS_Imvestments_logo.png" alt="" /></span>
                 <div class="logo-text">
-                    <span class="brand-name">QRT's Investment</span>
+                    <span class="brand-name">QRTS Investments</span>
                     <span class="brand-tagline">Satisfaction Guaranteed</span>
                 </div>
             </a>
@@ -70,7 +70,7 @@
         <!-- ── Page Hero ── -->
         <section class="page-hero page-hero--right contact-page-hero"
             style="--page-hero-image: url('assets/images/ed-condos.jpg');">
-            <div class="hero-brand-crest" aria-label="QRT's Investment family legacy emblem">
+            <div class="hero-brand-crest" aria-label="QRTS Investments family legacy emblem">
                 <img src="assets/logos/concepts/QTRS_Imvestments_logo.png" alt="" />
                 <span>Family &bull; Legacy &bull; Service</span>
             </div>
@@ -92,95 +92,64 @@
                         <p style="margin-bottom:28px;">A phone call is my preferred way to begin. You may also send a
                             message with the details of your property, goal, timing, and main concern.</p>
 
-                        <form data-form="contact" novalidate>
+                        <div id="webformafy-embed-ly75xz3d"
+                            style="width:100%;max-width:100%;overflow:hidden;line-height:0;"></div>
+                        <script>
+                            (function () {
+                                var root = document.getElementById("webformafy-embed-ly75xz3d");
+                                if (!root) return;
 
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="contact-first">First Name <span
-                                            style="color:var(--pink)">*</span></label>
-                                    <input type="text" id="contact-first" name="first_name"
-                                        placeholder="Your first name" required autocomplete="given-name" />
-                                </div>
-                                <div class="form-group">
-                                    <label for="contact-last">Last Name <span style="color:var(--pink)">*</span></label>
-                                    <input type="text" id="contact-last" name="last_name" placeholder="Your last name"
-                                        required autocomplete="family-name" />
-                                </div>
-                            </div>
+                                var src = "https://webformafy.com/Public/Form/46?embed=1&autoResize=1";
+                                var frame = document.createElement("iframe");
 
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="contact-email">Email Address <span
-                                            style="color:var(--pink)">*</span></label>
-                                    <input type="email" id="contact-email" name="email" placeholder="you@example.com"
-                                        required autocomplete="email" />
-                                </div>
-                                <div class="form-group">
-                                    <label for="contact-phone">Phone Number <span
-                                            style="color:var(--pink)">*</span></label>
-                                    <input type="tel" id="contact-phone" name="phone" placeholder="(xxx) xxx-xxxx"
-                                        required autocomplete="tel" />
-                                </div>
-                            </div>
+                                frame.src = src;
+                                frame.width = "100%";
+                                frame.height = "640";
+                                frame.title = "Tell me what you are working through";
+                                frame.frameBorder = "0";
+                                frame.style.cssText = "display:block;width:100%;max-width:100%;height:640px;min-height:0;border:0;border-radius:12px;box-shadow:0 2px 16px rgba(15,23,42,0.12);overflow:hidden;";
 
-                            <div class="form-group">
-                                <label for="contact-interest">I'm Interested In <span
-                                        style="color:var(--pink)">*</span></label>
-                                <select id="contact-interest" name="interest" required>
-                                    <option value="" disabled selected>Select your area of interest</option>
-                                    <option value="buying">Buying a home</option>
-                                    <option value="selling">Selling a property</option>
-                                    <option value="investing">Real estate investing</option>
-                                    <option value="multi-family">Multifamily homes</option>
-                                    <option value="commercial-land">Commercial or land</option>
-                                    <option value="wholesale-rehab">Wholesale or property improvement</option>
-                                    <option value="distressed">Foreclosures, short sales, or REO</option>
-                                    <option value="condo-townhome">Condos, townhomes, or lakefront</option>
-                                    <option value="leases-rentals">Leases or rentals</option>
-                                    <option value="classes">Real estate classes or education</option>
-                                    <option value="consulting">Consulting or coaching</option>
-                                    <option value="general">General inquiry</option>
-                                </select>
-                            </div>
+                                root.appendChild(frame);
 
-                            <div class="form-group">
-                                <label for="contact-timeline">How Soon Are You Looking to Act? <span
-                                        style="color:var(--pink)">*</span></label>
-                                <select id="contact-timeline" name="timeline" required>
-                                    <option value="" disabled selected>Select a timeframe</option>
-                                    <option value="now">I am ready now</option>
-                                    <option value="1-3months">Within 1 to 3 months</option>
-                                    <option value="3-6months">Within 3 to 6 months</option>
-                                    <option value="6-12months">Within 6 to 12 months</option>
-                                    <option value="exploring">Just exploring for now</option>
-                                </select>
-                            </div>
+                                var origin = new URL(src).origin;
+                                window.addEventListener("message", function (event) {
+                                    if (event.origin !== origin || !event.data) return;
 
-                            <div class="form-group">
-                                <label for="contact-contact-method">Best Way to Reach You</label>
-                                <select id="contact-contact-method" name="contact_method">
-                                    <option value="" disabled selected>Select preferred contact method</option>
-                                    <option value="phone">Phone call</option>
-                                    <option value="email">Email</option>
-                                    <option value="either">Either is fine</option>
-                                </select>
-                            </div>
+                                    if (event.data.type === "webformafy:resize") {
+                                        var nextHeight = Math.max(320, parseInt(event.data.height, 10) || 0);
+                                        frame.height = String(nextHeight);
+                                        frame.style.height = nextHeight + "px";
+                                        root.style.height = nextHeight + "px";
+                                        return;
+                                    }
 
-                            <div class="form-group">
-                                <label for="contact-message">Message <span style="color:var(--pink)">*</span></label>
-                                <textarea id="contact-message" name="message"
-                                    placeholder="Describe your property, goal, timing, and main question."
-                                    required></textarea>
-                            </div>
+                                    if (event.data.type === "webformafy:redirect" && event.data.url) {
+                                        try {
+                                            var target = new URL(event.data.url);
+                                            if (target.protocol === "https:" || target.protocol === "http:") {
+                                                window.location.href = target.toString();
+                                            }
+                                        } catch (e) { }
+                                        return;
+                                    }
 
-                            <button type="submit" class="btn btn-primary"
-                                style="width:100%; font-size:1.05rem; padding:16px;">
-                                <i class="fa-solid fa-paper-plane"></i>&nbsp; Send My Message
-                            </button>
-                            <p class="form-note text-center mt-8">Your email program will open so you can review and send
-                                your message directly to me.</p>
-                            <div class="form-message" role="alert"></div>
-                        </form>
+                                    if (event.data.type === "webformafy:order-confirmed") {
+                                        try {
+                                            window.dispatchEvent(new CustomEvent("webformafy:order-confirmed", { detail: event.data }));
+                                        } catch (e) { }
+                                        return;
+                                    }
+
+                                    if (event.data.type === "webformafy:focus") {
+                                        try {
+                                            frame.scrollIntoView({ behavior: "smooth", block: "start" });
+                                        } catch (e) {
+                                            frame.scrollIntoView();
+                                        }
+                                    }
+                                });
+                            })();
+                        </script>
                     </div>
 
                     <!-- ── Contact Info Sidebar ── -->
@@ -239,35 +208,64 @@
                                 message or send a text. Text messages are typically answered within 24 hours.</p>
                             <span class="phone-cta"><a href="tel:+12392566316" style="color:inherit;">239.256.6316</a></span>
 
-                            <form data-form="priority" novalidate style="margin-top:16px;">
-                                <div class="form-group">
-                                    <label for="priority-name" style="color:rgba(255,255,255,0.85);">Your Name <span
-                                            style="color:var(--pink-light)">*</span></label>
-                                    <input type="text" id="priority-name" name="name" placeholder="Your full name"
-                                        required autocomplete="name" />
-                                </div>
-                                <div class="form-group">
-                                    <label for="priority-phone" style="color:rgba(255,255,255,0.85);">Your Phone Number
-                                        <span style="color:var(--pink-light)">*</span></label>
-                                    <input type="tel" id="priority-phone" name="phone"
-                                        placeholder="Best number to reach you" required autocomplete="tel" />
-                                </div>
-                                <div class="form-group">
-                                    <label for="priority-best-time" style="color:rgba(255,255,255,0.85);">Best Time to
-                                        Call</label>
-                                    <select id="priority-best-time" name="best_time">
-                                        <option value="" disabled selected>Preferred time of day</option>
-                                        <option value="morning">Morning, 9 AM to 12 PM</option>
-                                        <option value="afternoon">Afternoon, 12 PM to 5 PM</option>
-                                        <option value="evening">Evening, 5 PM to 6 PM</option>
-                                        <option value="anytime">Anytime</option>
-                                    </select>
-                                </div>
-                                <button type="submit" class="btn btn-primary" style="width:100%;">
-                                    <i class="fa-solid fa-phone-volume"></i>&nbsp; Request My Call
-                                </button>
-                                <div class="form-message" role="alert"></div>
-                            </form>
+                            <div id="webformafy-embed-3vq1zgxi"
+                                style="width:100%;max-width:100%;overflow:hidden;line-height:0;margin-top:16px;"></div>
+                            <script>
+                                (function () {
+                                    var root = document.getElementById("webformafy-embed-3vq1zgxi");
+                                    if (!root) return;
+
+                                    var src = "https://webformafy.com/Public/Form/47?embed=1&autoResize=1";
+                                    var frame = document.createElement("iframe");
+
+                                    frame.src = src;
+                                    frame.width = "100%";
+                                    frame.height = "640";
+                                    frame.title = "Request a Personal Priority Call";
+                                    frame.frameBorder = "0";
+                                    frame.style.cssText = "display:block;width:100%;max-width:100%;height:640px;min-height:0;border:0;border-radius:12px;box-shadow:0 2px 16px rgba(15,23,42,0.12);overflow:hidden;";
+
+                                    root.appendChild(frame);
+
+                                    var origin = new URL(src).origin;
+                                    window.addEventListener("message", function (event) {
+                                        if (event.origin !== origin || !event.data) return;
+
+                                        if (event.data.type === "webformafy:resize") {
+                                            var nextHeight = Math.max(320, parseInt(event.data.height, 10) || 0);
+                                            frame.height = String(nextHeight);
+                                            frame.style.height = nextHeight + "px";
+                                            root.style.height = nextHeight + "px";
+                                            return;
+                                        }
+
+                                        if (event.data.type === "webformafy:redirect" && event.data.url) {
+                                            try {
+                                                var target = new URL(event.data.url);
+                                                if (target.protocol === "https:" || target.protocol === "http:") {
+                                                    window.location.href = target.toString();
+                                                }
+                                            } catch (e) { }
+                                            return;
+                                        }
+
+                                        if (event.data.type === "webformafy:order-confirmed") {
+                                            try {
+                                                window.dispatchEvent(new CustomEvent("webformafy:order-confirmed", { detail: event.data }));
+                                            } catch (e) { }
+                                            return;
+                                        }
+
+                                        if (event.data.type === "webformafy:focus") {
+                                            try {
+                                                frame.scrollIntoView({ behavior: "smooth", block: "start" });
+                                            } catch (e) {
+                                                frame.scrollIntoView();
+                                            }
+                                        }
+                                    });
+                                })();
+                            </script>
                         </div>
 
                         <!-- Direct Contact Info -->
@@ -380,10 +378,10 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img class="footer-brand-mark" src="assets/logos/concepts/QTRS_Imvestments_logo.png"
-                        alt="QRT's Investment family legacy emblem" loading="lazy" />
-                    <span class="brand-name">QRT's Investment</span>
+                        alt="QRTS Investments family legacy emblem" loading="lazy" />
+                    <span class="brand-name">QRTS Investments</span>
                     <span class="tagline">&ldquo;Satisfaction Guaranteed.&rdquo;</span>
-                    <p>QRT's Investment is led by Ed Harris, a Florida real estate agent, investor, and educator
+                    <p>QRTS Investments is led by Ed Harris, a Florida real estate agent, investor, and educator
                         affiliated with Your Home Sold Guaranteed.</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/edharrissells" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
@@ -431,7 +429,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>&copy; 2026 QRT's Investment. All rights reserved.</span>
+                <span>&copy; 2026 QRTS Investments. All rights reserved.</span>
                 <span>Florida Real Estate License SL3617077 &nbsp;|&nbsp; Privacy inquiries by email</span>
             </div>
         </div>
