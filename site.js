@@ -39,7 +39,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Close on Escape key
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && hamburger.classList.contains('open')) { closeNav(); }
+      if (e.key === 'Escape' && hamburger.classList.contains('open')) { closeNav(); hamburger.focus(); }
+    });
+
+    // Release the scroll lock when rotating a tablet or resizing to desktop.
+    window.matchMedia('(max-width: 960px)').addEventListener('change', function (event) {
+      if (!event.matches) { closeNav(); }
     });
   }
 
